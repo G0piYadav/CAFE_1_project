@@ -1,0 +1,195 @@
+body {
+    background-color: rgb(57, 4, 4);
+}
+
+
+.head {
+    
+    height: 100px;
+    width: 100%;
+    background-color: rgb(57, 4, 4);
+    position:absolute ;
+    
+}
+
+.head ul {
+    padding-left: 980px;
+    padding-top:30px;
+
+}
+
+.head ul li {
+    color: white;
+    float: left;
+    margin-left: 20px;
+    list-style: none;
+    /* font-style: inherit; */
+    font-size: 20PX;
+
+}
+.bg {
+    background-image:url('IMAGES/background.jpg');
+    height: 650px;
+    width: 1316px;
+   
+}
+
+.bg h1 {
+    color: white;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 0px;
+    
+}
+
+
+.foot {
+    color: white;
+    display: flex;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.hero-container {
+    list-style: none;
+    text-align: center;
+}
+
+.header-container {
+    margin-top: 200px;
+    list-style: none;
+}
+
+.home {
+    padding: 20px;
+    color: rgb(12, 227, 166);
+    font-size: large;
+    list-style: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+.home ul li {
+    list-style: none;
+
+}
+
+
+.menu {
+    padding: 40px;
+
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+}
+
+.menu-item {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: 2s;
+
+}
+
+.menu-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.menu-item img:hover {
+    transform: scale(1.16);
+    z-index: 5;
+    transition: cubic-bezier(0.785, 0.135, 0.15, 0.86);
+}
+
+.button {
+    margin-left: 350px;
+    background-color: rgb(78, 3, 3);
+    font-size: large;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-radius: 5px;
+}
+
+.button:hover {
+    transform: scale(1.16);
+    z-index: 7;
+    transition: step-start;
+}
+
+.rating-container {
+    position: relative;
+    width: 300px;
+    height: 100px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.rating-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+
+.rating-star {
+    font-size: 20px;
+    color: #ff9900;
+}
+
+.rating-message {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.customer-avatar {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.customer-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.footer {
+    padding: 20px 0;
+    text-align: left;
+    color: white;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.form {
+    padding: 10px;
+}
+
+#opening hours {
+    padding: 20px 0;
+    text-align: right5;
+    color: white;
+}
