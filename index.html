@@ -5,17 +5,20 @@
     <meta charset="UTF-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Starbucks</title>
+    <title>Dreamy Drip Cafe</title>
     <link rel="stylesheet" href="style3.css">
+</head>
 
 <body>
     <!--Navigation bar-->
     <!-- USE a logo image in the navigation bar as logo.jpg  -->
     <div class="head">
+        <div class="brand">Dreamy Drip</div>
         <ul>
-            <li><a href="#home"></a>HOME</li>
-            <li><a href="#menu"></a>MENU</li>
-            <li><a href="#contact"></a>CONTACT</li>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#menu">MENU</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="#menu">Cart <span id="cart-count">0</span></a></li>
         </ul>
     </div>
     <!-- Hero Section -->
@@ -24,7 +27,21 @@
         <h1>Dreamy Drip</h1>
         <section id="home" class="HOME">
             <div class="hero-container">
-            <h1>Welcome to Dreamy Drip Your spot for the best coffee in ALLAHABAD!</h1>
+                <div class="hero-copy">
+                    <p class="hero-tag">Freshly roasted • Cozy vibes • Local favorites</p>
+                    <h1>Welcome to Dreamy Drip, your spot for the best coffee in Allahabad!</h1>
+                    <p class="hero-text">Sip on handcrafted drinks, enjoy a relaxing atmosphere, and treat yourself to freshly baked goodness every day.</p>
+                    <div class="hero-actions">
+                        <a class="hero-btn" href="#menu">Explore Menu</a>
+                        <button class="hero-btn secondary" id="special-offer-btn" type="button">Today's Special</button>
+                    </div>
+                    <p id="offer-message" class="offer-message">Enjoy a free pastry with every large coffee.</p>
+                </div>
+                <div class="hero-highlights">
+                    <div class="highlight-card">Freshly Brewed</div>
+                    <div class="highlight-card">Cozy Ambience</div>
+                    <div class="highlight-card">Fast Service</div>
+                </div>
                 <div class="home">
                     <h2>Home</h2>
                     <ul>
@@ -32,7 +49,7 @@
                             <h4>Experience the Perfect Blend</h4>
                         </li>
                         Indulge in our expertly crafted coffee, delicious drinks, and warm atmosphere.<br> Our cafe is
-                        dedicated to providing a cozy spot for friends and family togather.
+                        dedicated to providing a cozy spot for friends and family together.
                         <li>
                             <h4>Our Story</h4>
                         </li>
@@ -52,6 +69,25 @@
             </div>
         </section>
     </div>
+    <section class="info-strip">
+        <div class="info-card">
+            <h3>Premium Beans</h3>
+            <p>We serve only carefully selected coffee beans for rich flavor and aroma.</p>
+        </div>
+        <div class="info-card">
+            <h3>Comfort First</h3>
+            <p>Relax in a warm, welcoming atmosphere made for study sessions and meetups.</p>
+        </div>
+        <div class="info-card">
+            <h3>Fast Pickup</h3>
+            <p>Order ahead and enjoy quick service for your busy schedule.</p>
+        </div>
+    </section>
+    <section class="cart-summary" aria-label="Shopping cart">
+        <h3>Your Cart</h3>
+        <p id="cart-empty">Your cart is empty.</p>
+        <ul id="cart-items"></ul>
+    </section>
     <!-- Menu Section -->
     <section id="menu" class="MENU">
         <h2 style="color: white;">Our Menu</h2>
@@ -113,20 +149,11 @@
         </div>
     </section>
     <!--rating section-->
-    <section>
+    <section class="testimonial-section">
         <div class="rating-container">
             <div class="rating-box">
                 <div class="rating-star">★★★★★</div>
-                <div class="rating-message">Excellent service!</div>
-                <div class="customer-avatar">
-                    <img src="IMAGES/customer.jpg" alt="Customer Avatar">
-                </div>
-            </div>
-        </div>
-        <div class="rating-container">
-            <div class="rating-box">
-                <div class="rating-star">★★★★★</div>
-                <div class="rating-message">Excellent service!</div>
+                <div class="rating-message">Excellent service and delicious coffee every time.</div>
                 <div class="customer-avatar">
                     <img src="IMAGES/customer.jpg" alt="Customer Avatar">
                 </div>
@@ -149,13 +176,14 @@
                         <p><b> &#x1F3EC Address: </b>Apna Campus,Allahabad</p>
                     </div>
                     <form class="form">
-                        <strong style="text-align: center;">Get touch me</strong><br>
+                        <strong>Get in touch</strong>
                         <input type="text" placeholder="Your Name">
                         <input type="text" placeholder="Your Email">
                         <input type="text" placeholder="Your Phone">
-                        <input placeholder="Write your message" cols="18" rows="1">
+                        <textarea placeholder="Write your message" rows="3"></textarea>
                         <input type="submit" value="Send Message">
                     </form>
+                    <p id="form-status" class="status-message">We'd love to hear from you!</p>
                 </ul>
             </div>
             <div class="opening-hours">
@@ -173,8 +201,9 @@
         </div>
     </footer>
     <footer class="foot">
-        <p> Copyright @ | code with Gopi❤️</p>
+        <p>Copyright © <span id="year"></span> | code with Gopi ❤️</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 
 </html>
